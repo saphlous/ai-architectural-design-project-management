@@ -1,0 +1,9 @@
+cff-version: "1.2.0"
+message: "This metadata describes the bilingual repository edition. To cite the working paper, use the recommended citation on the v1.0 release page."
+title: "Trust and Verification in AI-Assisted Architectural Design and Project Management (Chinese and English Editions)"
+authors:
+  - name: "saphlous"
+version: "1.0"
+date-released: "2026-12-06"
+repository-code: "https://github.com/saphlous/ai-architectural-design-project-management"
+url: "https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0"

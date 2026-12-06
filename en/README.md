@@ -4,7 +4,7 @@ An exploratory study of two anonymized cases and a lifecycle management framewor
 
 **Working paper · December 2026 · English edition**
 
-[Chinese edition](https://github.com/saphlous/ai-architectural-design-project-management)
+[Chinese edition](https://github.com/saphlous/ai-architectural-design-project-management) · [Recommended citation](#recommended-citation) · [v1.0 release](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
 
 **Contents**
 
@@ -279,6 +279,10 @@ Record the **project or area, review date, and design and mock-up revisions**. I
 ## Data availability
 
 Tables 1 and 2 and the case figures provide anonymized extracts, redrawn diagrams, and two backyard images supplied by the project team. The original design files and working records are private project materials. Full reproduction of the checks requires access to the relevant model or drawing revision or the original test inputs.
+
+## Recommended citation
+
+> *Trust and verification in AI-assisted architectural design and project management: An exploratory study of two anonymized cases and a lifecycle management framework* (v1.0, working paper, English edition). (2026). GitHub. [v1.0 release](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
 
 ## References
 

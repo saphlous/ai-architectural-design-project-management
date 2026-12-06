@@ -4,7 +4,7 @@
 
 **研究工作论文 · 2026 年 12 月**
 
-[English edition](en/README.md)
+[English edition](en/README.md) · [推荐引用](#推荐引用) · [v1.0 发布页](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
 
 **目录**
 
@@ -283,6 +283,10 @@ BIM 研究将建筑信息建模置于技术、流程与参与方协作的共同�
 ## 数据可得性
 
 表 1、表 2 及案例图提供匿名摘述、重绘结果与项目方提供的两张后院图像。原始设计文件与工作记录属于未公开项目资料，完整复算需取得对应版本的模型、图纸或测试输入。
+
+## 推荐引用
+
+> *AI 辅助建筑设计与项目管理的可信边界：基于两个匿名案例的探索性研究与全生命周期管理框架*（v1.0，研究工作论文，中文版）。（2026）。GitHub。[v1.0 发布页](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
 
 ## 参考文献
 
