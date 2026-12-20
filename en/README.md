@@ -2,13 +2,15 @@
 
 An exploratory study of two anonymized cases and a lifecycle management framework
 
-**Working paper · December 2026 · English edition**
+**Working paper · v1.1 · December 2026 · English edition**
 
-[Chinese edition](https://github.com/saphlous/ai-architectural-design-project-management) · [Recommended citation](#recommended-citation) · [v1.0 release](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
+[Chinese edition](../README.md) · [Recommended citation](#recommended-citation) · [v1.1 release](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.1) · [v1.0 archive](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
 
 **Contents**
 
 [Abstract](#abstract) · [Introduction](#1-introduction) · [Related work](#2-related-work) · [Study design and materials](#3-study-design-and-materials) · [Case findings](#4-case-findings) · [Discussion](#5-discussion) · [Lifecycle management framework](#6-lifecycle-management-framework) · [Conclusions](#7-conclusions)
+
+[Model-to-CAD handover](#47-model-to-cad-handover-and-drawing-checks) · [Landmark sightline](#48-second-floor-landmark-sightline-and-image-review) · [Structural checks](#49-structural-report-comparison-and-independent-checks) · [Consultant handover](#63-consultant-handover-and-accountability)
 
 [Client acceptance checklist](#appendix-a-client-acceptance-checklist) · [Case and change record template](#appendix-b-case-and-change-record-template) · [Case sources](#case-sources) · [Data availability](#data-availability) · [References](#references)
 
@@ -16,7 +18,7 @@ An exploratory study of two anonymized cases and a lifecycle management framewor
 
 Artificial intelligence (AI) can accelerate the production of design options, models, and drawings. Project teams still need to assess which outputs can support design decisions, professional approval, and downstream delivery. This paper examines internal records from two building projects in the United Arab Emirates. Using individual design and management events as the unit of analysis, it compares the inputs, the role of each tool, the results of review, the status of each issue, and the limits of the evidence. UAE Project 1 provides evidence on vehicle clearance, multidisciplinary coordination, and draft technical documentation. UAE Project 2 provides a contrast through façade studies, spatial experience, and handovers between models and visualizations.
 
-The cases show how AI can work with parametric scripts, building information modeling (BIM), and analysis tools to support reviewable comparisons and engineering checks when the geometry, rules, and baseline are defined. Studies of ramp clearance and corner columns show the limits of localized construction changes. In the backyard case, adding the surrounding buildings exposed an unrealistic viewpoint and direct views from neighboring windows. A façade louver study quantified how opening only the eye-level band affected views, shading, and privacy. The paper proposes assigning AI a role for each task, reviewing outputs against their intended use at each stage, and controlling changes by revision. It records client acceptance, model or mock-up verification, and in-use experience separately. The cases differ in scope and provide neither a control group nor complete labor records. The findings therefore concern how the workflow operates and the conditions in which it can be applied.
+The cases show how AI can work with parametric scripts, building information modeling (BIM), and analysis tools to support reviewable comparisons and engineering checks when the geometry, rules, and baseline are defined. Follow-up records from UAE Project 1 extend the evidence to deliverables prepared for consultant review. They cover handover from the model to CAD, the review of a second-floor sightline to a landmark, and independent checks of structural calculations. The backyard case in Project 2 provides a comparison through site modeling and checks on views from neighboring buildings. The paper proposes defining the role of AI for each task, controlling revisions, and recording what consultants receive and who signs off on it. Client acceptance, model or mock-up verification, and post-occupancy experience each require their own evidence. Given the scope of the cases and the available labor and field records, the findings concern review methods and their conditions of use.
 
 **Keywords** — architectural design, project management, generative AI, building information modeling, information management, post-occupancy evaluation
 
@@ -51,7 +53,7 @@ The study uses an exploratory, retrospective two-case design. Both projects bega
 | Project focus | Building design involving several disciplines | Building design focused on façades, the backyard, and a light court |
 | Main issues | Headroom, vehicle circulation, structural and MEP interfaces, and consistency across technical documents | Façade composition, views, shading, street-facing privacy, and privacy between dwellings |
 | Core materials | Working records, model measurements, preliminary calculation summaries, drawing reviews, and pilot deliverables | Option comparisons, working records, and reviews of untextured models and presentation images |
-| Documented stages | Comparison of options on an existing plan, engineering coordination, and pilot drawing production | Design on an existing plan, including façade development and refinement of selected spaces |
+| Documented stages | Comparison of options on an existing plan, engineering coordination, pilot drawing production, and preparation of material for consultant review | Design on an existing plan, including façade development and refinement of selected spaces |
 
 The cases begin with existing floor plans. The records provide no case verification of formal issue, site construction, or performance in use.
 
@@ -60,6 +62,8 @@ The cases begin with existing floor plans. The records provide no case verificat
 An event concerns one identifiable design element and a change or correction, such as a ramp headroom review, a site model revision, or an option comparison for louver density. Repeated iterations of the same element remain part of that event. Events were selected from the main report, focused technical studies, and working records when they identified the element, the action, and the outcome. The account retains discovered issues, unresolved items, and checks still pending. Figure and table citations identify the corresponding report sections or records. [Case sources C1–C6](#case-sources)
 
 Each event records five fields: the original requirements and inputs, the tools involved and their role, the resulting deliverable, the review outcome, and the evidence still needed. Findings distinguish four kinds of statement: **documented design decisions**, **documented model or document checks**, **process accounts in the source records**, and **verification methods proposed in this paper**. A single event may include several kinds of statement. Renderings can support aesthetic discussion and help identify representation errors. Confidence in what they depict about geometry, lighting, thermal performance, or use depends on the underlying model and any available measurements.
+
+This revision retains the evidence from the original cases. Follow-up records from Project 1 through December 18, 2026, supply three events with an identifiable baseline, a deliverable, and a record of discrepancies reviewed. The internal issue instructions and scope and fee estimates document the conditions under which management decisions were being considered. Project 2 retains its role as a comparison through the original site and spatial experience studies. [Case sources C7–C10](#case-sources)
 
 ### 3.3 Analysis and review criteria
 
@@ -166,6 +170,48 @@ Aesthetic review requires clear representations of space and materials. Comfort 
 
 The scenario method can transfer to other building types. A hospital could follow first-time patients from drop-off to the consulting room. A residential project could assess arrival routines and nighttime privacy. An office could test peak circulation and video calls. Post-occupancy evaluation can combine observed behavior, user feedback, and environmental measurements to help distinguish design, construction, commissioning, and operational factors. [References 8–9](#references)
 
+### 4.7 Model-to-CAD handover and drawing checks
+
+UAE Project 1 needed drawings for consultants to review the architectural, structural, and MEP coordination. The team selected contemporaneous architectural and MEP models, recorded the structural scheme, file checksums, coordinate conventions, and level datums, and reprojected the affected drawings from the consolidated model. The architectural drawings used finished levels and equipment outlines. Structural and MEP drawings recorded structural levels, equipment envelopes, and routes according to their intended use. The handover had to establish where the geometry came from and which decisions each representation could support. [Case source C7](#case-sources)
+
+The accompanying text schedule swapped the equipment assignments for two roof shafts. The team checked the architectural and MEP objects against the equipment record, corrected the assignments in the handover record, and checked the alignment of shaft boundaries across three architectural, structural, and MEP roof drawings. It reopened 40 DWG files, and the file audit reported zero errors for all 40. A separate check used the same viewport projections to compare lines and straight polyline segments in CAD and PDF on 38 technical sheets. Circles, fills, fonts, and dimension blocks require separate checks. [Case source C7](#case-sources)
+
+<a name="figure-6"></a>
+
+![Anonymized model-to-CAD handover. The top row shows controlled architectural and MEP inputs, common coordinates and levels, drawing production, and verification by reopening and comparing files. The bottom shows the reported and corrected roof equipment assignments.](figures/figure-06-model-to-cad.png)
+
+**Figure 6. Model-to-CAD handover and reconciliation of roof equipment assignments.** Generic identifiers represent equipment and shafts. The diagram shows how assignments were checked. Reopening 40 DWG files and comparing straight segments on 38 technical sheets were distinct checks, each with its own scope. [Case source C7](#case-sources)
+
+The case verifies that the files could be opened, specified geometry could be aligned, and accompanying notes could be traced to the inputs. Opening supports, drainage, maintenance access, acoustics, and post-tensioning remained listed for consultant review. The recipient's acknowledgment would establish which files and uses were accepted. Formal issue would require the relevant discipline approvals. See [Section 6.3](#63-consultant-handover-and-accountability) for the proposed responsibilities and handover record.
+
+### 4.8 Second-floor landmark sightline and image review
+
+UAE Project 1 sought a view of a distant landmark from a second-floor window while retaining the façade louvers and stone surround. A fin obstructed the original view. Using the same model, the team compared five viewpoints and selected a position 0.55 m along the window at an eye height of about 1.40 m. It recorded the lens settings and retained the architectural geometry, fin angles, and CAD baseline. Sampled rays and the direct model render showed the landmark's tip and upper portion from the selected view, while surrounding masses obscured its lower portion. The result depends on that viewpoint, assumed glazing treatment, discrete ray samples, and context geometry that includes estimated heights. [Case source C8](#case-sources)
+
+The team compared the direct model render with an AI-refined image prepared for presentation. On the same image frame, the landmark tip in the refined image sat about 31 pixels below its model projection, and details of the surroundings also changed. The team replaced the presentation viewpoint and retained both renderings for comparison. The controlled geometry and ray records support review of visibility. The refined image supports discussion of materials and atmosphere. [Case source C8](#case-sources)
+
+<a name="figure-7"></a>
+
+![Anonymized sightline diagram. On the left, a louver blocks the original ray and a ray from a camera shifted along the window reaches the upper part of a generic landmark. On the right, generic markers show the difference between the projected tip and the tip shown in the refined image.](figures/figure-07-landmark-sightline.png)
+
+**Figure 7. Second-floor viewpoint adjustment and displacement in the refined image.** The plan and landmark are schematic and drawn without a scale. The displacement describes the difference between tip locations in two images of the same size. [Case source C8](#case-sources)
+
+A full-scale window mock-up should check the louvers, frame, and glass reflections at representative seated and standing eye heights, recording the shading position, time of day, and visible part of the target. A post-occupancy review should repeat the checks at the corresponding positions and record whether glare or warmth prompts users to adjust shading. The available model finding covers one selected second-floor position. Sightlines from every seat at the third-floor round table in Table 2, as well as actual shading and comfort, require their own checks.
+
+### 4.9 Structural report comparison and independent checks
+
+UAE Project 1 compared a preliminary structural report with a separate calculation package. Reviewers matched 80 column segments by level and member, checked load-combination labels and sections, and compared the reported axial forces with two simplified calculation approaches. Using a difference of up to 20% as a descriptive grouping, the coupled slab model placed 24 of 80 segments in that group. The tributary-area method placed 43 of 80 in it. Both comparisons used the same reference report. Loads and supports had yet to be fully harmonized. The counts show how the comparison changed with the calculation approach, using preliminary reported figures as the benchmark. [Case source C9](#case-sources)
+
+The follow-up reviewed all 42 rows of the updated issue list. Reviewers recalculated selected punching-shear ratios from tabulated inputs and examined how nearby openings and beam strips affected the candidate control perimeter. Differences in the perimeter were flagged for discipline review. Repeating a calculation can establish the numeric relationship for the given inputs and formula. An independently constructed simplified model can test sensitivity to supports or load paths. Professional approval still requires confirmation of loads, supports, effective sections, original analysis models, and applicable checks. [Case source C9](#case-sources)
+
+<a name="figure-8"></a>
+
+![Anonymized structural cross-check. The column diagram shows an opening and a beam strip as inputs to checking the effective perimeter. The bars show that 24 and 43 of the same 80 column segments fell within 20 percent of the corresponding reported values under the two calculation approaches.](figures/figure-08-structural-cross-check.png)
+
+**Figure 8. Column perimeter review and comparison of column-segment results.** The left panel illustrates check inputs without reproducing the design geometry. The right panel uses 80 matched segments as its denominator. The 20% threshold groups results for description. Technical acceptance criteria require professional confirmation. [Case source C9](#case-sources)
+
+The work produced traceable discrepancy tables, recalculation inputs, and a list of assumptions to confirm. The comparison counts and the 42-row issue review cover different scopes. The consultant handover should retain the stated basis of each. With the original analysis files and confirmed design conditions, the consultant can determine which differences follow from loads, supports, or modeling assumptions and decide how to address them.
+
 ## 5 Discussion
 
 ### 5.1 Assessing fitness for use by task
@@ -188,11 +234,13 @@ The backyard case shows how the actual relationships between neighboring buildin
 
 The review methods draw on the selected events and the error categories in the main report. Reviewers should assess the legibility of AI outputs, the repeatability of calculations, and the integrity of controlled files separately. For consequential decisions, a second pass by the same tool can supplement a review. An independent check should use confirmed source information, rules, views, or calculations. [Case source C1, Section 5](#case-sources) · [References 5, 7](#references)
 
+The two projects' visual records support the same sequence of checks. In Project 2, neighboring obstructions were missing from the model, and adding the site context led to viewpoints a person could actually occupy. In Project 1, the refined image shifted the landmark even though the underlying geometry was controlled. Checking the site and feasible viewpoints first, then aligning presentation images with model views from the same camera, helps locate discrepancies in the inputs, viewpoint selection, or image processing. [Section 4.4](#44-site-modeling-and-the-backyard-design) · [Section 4.8](#48-second-floor-landmark-sightline-and-image-review)
+
 ### 5.3 Transferability and evidence limits
 
 The transferable methods concern identifying inputs, organizing reviews, recording accountability, and tracking change. Each project must establish its own headroom targets, construction tolerances, and conditions for professional approval. Both cases come from practice in the same period, with different project types and different depths of involvement. The evidence relies mainly on retrospective records, which may favor more consequential issues. It lacks a complete record of missed issues, human effort by task, and user feedback. With multiple software tools and people involved in each workflow, the results cannot be attributed to a single tool.
 
-The findings support analytical rather than statistical generalization. Other projects can test whether the same methods work under comparable constraints. Industry-wide accuracy, time savings, and improvements in use require comparable studies designed to measure those outcomes. [Case source C1, Section 10](#case-sources)
+The follow-up records support file reopening checks, modeled sightline checks, and conditional recalculations for consultant review. All three come from Project 1. Project 2 continues to provide a design comparison. The findings support analytical generalization. Other projects can test whether the methods work under comparable constraints. Industry-wide accuracy, time savings, and improvements in use require comparable studies designed to measure those outcomes. [Case sources C1, Section 10, and C7–C9](#case-sources)
 
 ## 6 Lifecycle management framework
 
@@ -219,7 +267,23 @@ The ramp and corner-column studies illustrate what a handover should capture. Th
 
 The proposed food-service lift relocation in the [shaft case in Section 4.1](#service-riser-classification-and-cross-floor-change-review) and [Figure 1](#figure-1) provides a change-record example. At the proposal stage, mark the affected compartments, changeover floors, and services in a section and schedule from the same revision. Architectural and MEP teams check space and routing and agree who will verify fire separation, maintenance access, and vehicle clearance. Once approved, update the controlled model, floor drawings, and riser schedule. Close the change with checks made against that same revision. [Case source C6](#case-sources)
 
-### 6.3 Testable project management metrics
+### 6.3 Consultant handover and accountability
+
+Internal issue instructions for Project 1 recorded differences in the intended building use, design requirements, and revision status across three historical drawing sets. The proposed process called for the authorized client representative to confirm the brief and approved decisions. The design lead would establish the coordination baseline, state which historical drawings could be used and for what purpose, and ask each consultant to identify the documents adopted and the items still open. [Section 4.7](#47-model-to-cad-handover-and-drawing-checks) documents checks before handover. Table 3 is a proposed record for the steps that require acknowledgment by the recipient. Receipt, review, professional sign-off, and formal issue each require corresponding evidence. [Case sources C7, C10](#case-sources)
+
+**Table 3. Consultant handover register and acknowledgment**
+
+| Step | Record and supporting evidence | Responsibility |
+| --- | --- | --- |
+| Confirm the appointment and intended use | Intended building use, agreed requirements, appointment scope, permitted materials, and authorized contacts | The client representative confirms requirements and the appointment. The design lead confirms the information to be adopted as design input. |
+| Establish the issue baseline | Revisions and purposes of the model, drawings, calculations, and schedules, plus supersession, coordinates, file checks, and outstanding assumptions. List historical files separately. | The issuer registers and transmits the files. Each discipline checks its scope of use and interfaces. |
+| Confirm receipt and intended use | Revisions actually opened, portions accepted for use, rework needed, open issues, and response dates | The receiving consultant confirms what it will adopt and review. The design lead tracks interfaces. |
+| Sign off and close issues | Approval by the designated professional, evidence of issue closure, and the superseded files. Record whether use for submission or construction has been authorized. | Discipline leads carry out technical review. The authorized issuer controls what revision may be distributed and for which purpose. |
+| Verify fees and effort | Like-for-like quotes for the full scope and for the scope using existing deliverables, the work actually reused or repeated, and final fees and labor records | Cost and project management staff verify scope, quotes, and final fees. The authorized client representative makes commercial decisions. |
+
+AI can help prepare indexes, compare revisions, draft issue lists, and consolidate replies. The client representative confirms the appointment and decisions. The design lead coordinates the baseline and review. Consultants are responsible for the work they adopt and sign off on. The recorded fee scenarios use internal negotiating assumptions. Establishing a realized saving requires comparable formal quotes, a record of what the recipient actually accepted, and final fee records. [Case source C10](#case-sources)
+
+### 6.4 Testable project management metrics
 
 Teams planning to use AI can start by prospectively comparing recurring tasks, such as equipment schedule reconciliation, typical space layouts, and similar multidisciplinary changes. Before comparison, define the inputs, task complexity, timing boundaries, review criteria, and output maturity. The following metrics are proposed for future evaluation of the approach.
 
@@ -227,6 +291,7 @@ Teams planning to use AI can start by prospectively comparing recurring tasks, s
 | --- | --- | --- |
 | Delivery cycle and total human effort | Record elapsed time from complete inputs to a usable revision, as well as human hours spent generating, reviewing, correcting, and coordinating it. | Account for waiting and rework, and distinguish first-draft speed from total effort. |
 | First-pass review acceptance | Deliverables accepted without substantive return divided by first-round submissions. | Use a consistent definition of substantive return and a consistent review depth. |
+| Direct reuse by recipients | Deliverables that recipients confirm they adopted directly divided by deliverables they have reviewed. Define the unit counted and record items requiring adaptation separately. | Track the scope of adoption. Verify any savings in time and fees against their respective records. |
 | Issue closure and reopening | Record issues closed before irreversible downstream work and issues subsequently reopened. | Test whether earlier detection leads to durable resolution. |
 | Change-estimate error | Compare predicted cost and schedule effects with confirmed results for the same scope, and track them separately. | Distinguish design changes, supply conditions, and external factors. |
 | Experience and operational performance | Record satisfaction, measurement conditions, complaints, and corrective actions by activity and time. | Assess performance against agreed objectives and note occupancy scenarios and building-system operating states. |
@@ -239,6 +304,8 @@ The clearest engineering value in the two cases appeared in tasks with a control
 
 When using AI across the project lifecycle, teams should connect task inputs, permitted uses, review responsibility, revision impacts, and issued results in one traceable record. Change reviews should also consider cost, schedule, and operating conditions. The practices can transfer across building types. Whether they reduce rework, shorten delivery, or improve experience should be tested on future projects with clearly defined baselines.
 
+The follow-up extends the evidence to verifiable deliverables prepared for consultant review. Teams checked the model and drawings against a common baseline, verified a rendered view against modeled sightlines, and traced structural differences through independent calculations with stated assumptions. A consultant handover should capture the scope of the checks, unresolved assumptions, and what the recipient acknowledges. Professional approval, experience in the completed building, and realized financial outcomes each require their own records.
+
 ## Appendix A Client acceptance checklist
 
 Record the **project or area, review date, and design and mock-up revisions**. Identify representative occupants, activities, times, and test criteria. Record a finding, evidence reference, and responsible role separately for each cell. Where a check is still pending, record the planned date.
@@ -247,7 +314,9 @@ Record the **project or area, review date, and design and mock-up revisions**. I
 | --- | --- | --- | --- |
 | Arrival and spatial sequence | Confirm entrance legibility, the sequence of spaces, and primary sightlines. Record the selected revision and design principles to preserve. | Check the eye-level route, openings, clearance, and the lighting mock-up, plus the water feature or background sound where relevant. Record the level and conditions of verification. | Observe a first-time visitor’s route and peak circulation. Record hesitation, congestion, dwell time, and lighting or acoustic readings. |
 | Work, social interaction, and dwell time | Confirm layout, relationships between activities, degree of enclosure, and privacy needs. | Simulate full occupancy and people passing each other. Mock up a work or gathering area and check glare, noise, and draft. | Follow up with representative users, comparing actual occupancy and system operation with circulation, comfort, and disruption. |
-| Views, shading, and privacy | Confirm materials, view priorities, and acceptable shading and privacy trade-offs. | Check sightlines from each seat. Use a full-scale window mock-up to compare reflections, shading, and material appearance. | Review shading use, perceived warmth, reflections, and visibility from outside in representative seasons, at critical sun angles, and at night. |
+| Views, shading, and privacy | Confirm materials, view priorities, and acceptable shading and privacy trade-offs. | Check sightlines by seat, eye height, and shading position. Use a full-scale window mock-up to compare reflections, shading, and material appearance. Record sampling points and the level of verification. | Repeat measurements at the corresponding positions. Review shading use, perceived warmth, reflections, and visibility from outside in representative seasons, at critical sun angles, and at night. |
+
+The landmark case currently supplies modeled samples at one second-floor position for the verification column. Record client acceptance, full-scale mock-up findings, and experience in use when the corresponding evidence is available. [Section 4.8](#48-second-floor-landmark-sightline-and-image-review)
 
 **Follow-up record** — List open issues, owners, review dates, approved changes, and consequences for cost and schedule. Attach professional sign-off and physical test record references to the relevant issues.
 
@@ -276,13 +345,21 @@ Record the **project or area, review date, and design and mock-up revisions**. I
 
 **C6.** UAE Project 1. Preliminary review of service-shaft plans, longitudinal sections, and riser classification, November 2026, 8 pages. [Figure 1](#figure-1) is an anonymized redraw of the overview, section, and riser schedule on pp. 1–3.
 
+**C7.** UAE Project 1. Model synchronization and CAD handover checks and a list of open technical items in the consultant review package, December 15–16, 2026. See the sections on model inputs, findings, and verification scope. [Figure 6](#figure-6) draws on the roof equipment reconciliation and drawing verification workflow.
+
+**C8.** UAE Project 1. Second-floor viewpoint record, ray intersections, and paired direct and refined images using the same frame, December 16, 2026. See the entries for the viewpoint change and the revised drawing book. [Figure 7](#figure-7) draws on the recorded viewpoint shift, occlusion, and image displacement.
+
+**C9.** UAE Project 1. Independent comparison of two preliminary structural reports and checks on the revised report, December 14, 2026. See the statistics for 80 column segments, the column perimeter geometry trials, and the 42-row issue review. [Figure 8](#figure-8) uses the reported comparison counts and schematic geometry.
+
+**C10.** UAE Project 1. Internal drawing issue instructions and consultant scope and fee scenarios, December 14–18, 2026. These inform the acknowledgment, sign-off, and fee verification process in [Section 6.3](#63-consultant-handover-and-accountability).
+
 ## Data availability
 
-Tables 1 and 2 and the case figures provide anonymized extracts, redrawn diagrams, and two backyard images supplied by the project team. The original design files and working records are private project materials. Full reproduction of the checks requires access to the relevant model or drawing revision or the original test inputs.
+The case tables and figures provide anonymized extracts, redrawn diagrams, and two backyard images supplied by the project team. The new figures use generic identifiers, summary statistics, and schematic geometry. The original models, base drawings, georeferencing, calculation inputs, and consultant correspondence are private project materials. Full reproduction of the checks requires the relevant controlled revisions and inputs.
 
 ## Recommended citation
 
-> *Trust and verification in AI-assisted architectural design and project management: An exploratory study of two anonymized cases and a lifecycle management framework* (v1.0, working paper, English edition). (2026). GitHub. [v1.0 release](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.0)
+> *Trust and verification in AI-assisted architectural design and project management: An exploratory study of two anonymized cases and a lifecycle management framework* (v1.1, working paper, English edition). (2026). GitHub. [v1.1 release](https://github.com/saphlous/ai-architectural-design-project-management/releases/tag/v1.1)
 
 ## References
 
